@@ -22,10 +22,10 @@ jobs:
       push: ${{ github.event_name != 'pull_request' }}
       set-meta-labels: true
       set-meta-annotations: true
-      meta-images: ${{ vars.maryamla }}/hello-tp
+      meta-images: ${{ vars.DOCKERHUB_USERNAME }}/hello-tp
 
     secrets:
       registry-auths: |
         - registry: docker.io
-          username: ${{ vars.maryamla }}
+          username: ${{ vars.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
